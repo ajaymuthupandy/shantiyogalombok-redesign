@@ -1,0 +1,59 @@
+{
+  "site": "shantiyogalombok",
+  "originalUrl": "https://shantiyogalombok.com",
+  "originalDomain": "shantiyogalombok.com",
+  "siteType": "single-page",
+  "industry": "wellness",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Cormorant Garamond (closest match to the serif logo letterforms)",
+    "allowed": ["Cormorant Garamond"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#72765b"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#12 Organic Modernism",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid Design", "#66 One-Page Scrolling Design"],
+    "interaction": ["#16 3D / Spatial UI", "#71 Micro-interaction-Driven UI"]
+  },
+  "notes": [
+    "The current practice is freelance and appointment-only, not a fixed resort studio schedule.",
+    "Use the enlarged, higher-contrast typography scale: 21px body and 18px navigation on desktop.",
+    "Keep the shared scroll-linked 3D sequence connected across all six visual sections, clipped inside each section.",
+    "Preserve the professional interaction layer: 3D experience cards, animated real-review carousel, ambient hero zoom, and scroll progress.",
+    "Use GSAP ScrollTrigger for non-pinned section reveals and Framer Motion for 3D and UI interactions.",
+    "Keep the hero shala image cropped from the left to exclude the original photo's bright right-edge flare; do not add tint or shade overlays.",
+    "Preserve the user-requested reference decorations: detailed botanical sprigs, imperfect organic rings, session icons, crisp inline SVG singing bowl with striker/frangipani/vine, soft leaf shadows, and visible landscape-contour waves. Keep them clear of text and section neighbours."
+  ]
+}

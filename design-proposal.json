@@ -1,0 +1,18 @@
+{
+  "site": "shantiyogalombok",
+  "industry": "wellness",
+  "style": {
+    "primary": "#12 Organic Modernism",
+    "supporting": [],
+    "layout": ["#62 Asymmetric Grid Design", "#66 One-Page Scrolling Design"],
+    "interaction": ["#16 3D / Spatial UI", "#71 Micro-interaction-Driven UI"]
+  },
+  "fonts": ["Cormorant Garamond"],
+  "palette": ["#72765b", "#f3f0e8"],
+  "hero": "asymmetric split with editorial typography left and a pointer-responsive arched shala photograph right",
+  "sections": ["split hero", "offset teacher portrait and introduction", "interactive three-panel experience gallery", "sound wellness split with rotating image reveal", "training photo and concise curriculum", "compact contact landscape and footer"],
+  "motifs": ["lotus contour and arched meditation silhouette from the current Shanti logo"],
+  "components": ["TiltCard", "ServiceExplorer", "MobileMenu"],
+  "header": "sticky, original logo left, concise anchor navigation right",
+  "footer": "single compact row on deep sage"
+}
